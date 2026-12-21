@@ -3,3 +3,5 @@
 1.1.0: Make targets extensible.
 1.1.1: Add localization and customisation options for the Altcha widget.
 1.1.2: Add Vite assets loading from component class.
+1.1.3: Add a configuration file for the Altcha API prefix and secret key.
+1.1.4: Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions.
